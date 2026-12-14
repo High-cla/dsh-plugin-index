@@ -6,8 +6,8 @@ format-1 plugin index. The published index URL is:
 `https://raw.githubusercontent.com/High-cla/dsh-plugin-index/main/public/index.json`
 
 The daily GitHub Actions workflow reads the verified catalog from
-`https://api.dsh-plugin.org/plugins.zh.json`, converts its installable npm and
-Git sources into input for DeepSeek Harness's reference generator, then
+`https://api.dsh-plugin.org/plugins.zh.json`, selects installable npm package
+names as input for DeepSeek Harness's reference generator, then
 commits the generated `index.json` and any icon files to this public repository.
 GitHub Raw serves the file directly over HTTPS.
 
