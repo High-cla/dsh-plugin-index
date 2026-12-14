@@ -9,7 +9,8 @@ The daily GitHub Actions workflow reads the verified catalog from
 `https://api.dsh-plugin.org/plugins.zh.json`, selects installable npm package
 names as input for DeepSeek Harness's reference generator, then
 commits the generated `index.json` and any icon files to this public repository.
-GitHub Raw serves the file directly over HTTPS.
+GitHub Raw serves the file directly over HTTPS. The workflow reuses both the
+pnpm package store and generator source cache between runs.
 Only published npm bundles accepted by DSH are listed; packages missing a
 valid install source, version, or DSH compatibility declaration are omitted.
 

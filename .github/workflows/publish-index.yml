@@ -33,6 +33,8 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 24
+          cache: pnpm
+          cache-dependency-path: .tools/deepseek-harness/pnpm-lock.yaml
 
       - name: Restore generator cache
         uses: actions/cache@v4
