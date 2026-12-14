@@ -10,6 +10,8 @@ The daily GitHub Actions workflow reads the verified catalog from
 names as input for DeepSeek Harness's reference generator, then
 commits the generated `index.json` and any icon files to this public repository.
 GitHub Raw serves the file directly over HTTPS.
+Only published npm bundles accepted by DSH are listed; packages missing a
+valid install source, version, or DSH compatibility declaration are omitted.
 
 To publish immediately, run **Actions → Publish plugin index → Run workflow**.
 The workflow can also be run on demand with `workflow_dispatch`.

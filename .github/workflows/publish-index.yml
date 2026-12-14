@@ -46,6 +46,7 @@ jobs:
       - name: Convert the catalog to generator inputs
         run: |
           mkdir -p .cache public
+          rm -f public/index.json
           node scripts/catalog-to-sources.mjs .cache/plugins.txt
 
       - name: Install reference generator dependencies
@@ -54,14 +55,24 @@ jobs:
 
       - name: Generate format-1 index
         working-directory: .tools/deepseek-harness
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
-        run: >-
-          pnpm --filter @deepseek-ai/dsh-plugin-market-generator start
-          --input ../../.cache/plugins.txt
-          --output ../../public/index.json
-          --cache ../../.cache/plugin-market-generator
-          --title "DSH Plugin Hub"
+        shell: bash
+        run: |
+          set +e
+          pnpm --filter @deepseek-ai/dsh-plugin-market-generator start \
+            --input ../../.cache/plugins.txt \
+            --output ../../public/index.json \
+            --cache ../../.cache/plugin-market-generator \
+            --title "DSH Plugin Hub" \
+            --concurrency 8
+          status=$?
+          set -e
+          if [ "$status" -ne 0 ] && { [ "$status" -ne 1 ] || [ ! -s ../../public/index.json ]; }; then
+            exit "$status"
+          fi
+          node -e 'const index = JSON.parse(require("node:fs").readFileSync("../../public/index.json", "utf8")); if (index.format !== 1 || !Array.isArray(index.plugins) || index.plugins.length === 0) throw new Error("Generated index is invalid or empty")'
+          if [ "$status" -eq 1 ]; then
+            echo "::warning::Publishing a valid index while unavailable sources are omitted"
+          fi
 
       - name: Commit generated index
         run: |
