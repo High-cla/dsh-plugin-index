@@ -19,11 +19,10 @@ jobs:
       - name: Check out hosting repository
         uses: actions/checkout@v4
 
-      - name: Check out DSH for the reference generator
-        uses: actions/checkout@v4
-        with:
-          repository: deepseek-ai/deepseek-harness
-          path: .tools/deepseek-harness
+      - name: Clone DSH for the reference generator
+        run: |
+          mkdir -p .tools
+          git clone --depth 1 --branch master https://github.com/deepseek-ai/deepseek-harness.git .tools/deepseek-harness
 
       - name: Set up pnpm
         uses: pnpm/action-setup@v4
