@@ -28,12 +28,12 @@ jobs:
       - name: Set up pnpm
         uses: pnpm/action-setup@v4
         with:
-          version: 10
+          version: 11
 
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 22
+          node-version: 24
 
       - name: Restore generator cache
         uses: actions/cache@v4
@@ -57,7 +57,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: >-
-          pnpm --filter @deepseek-ai/dsh-plugin-market-generator start --
+          pnpm --filter @deepseek-ai/dsh-plugin-market-generator start
           --input ../../.cache/plugins.txt
           --output ../../public/index.json
           --cache ../../.cache/plugin-market-generator
