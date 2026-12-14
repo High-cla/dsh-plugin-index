@@ -78373,6 +78373,16 @@
       },
       "versions": [
         {
+          "version": "0.95.3",
+          "publishTimestamp": 1797271027,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1 || >=0.3.0-rc.2"
+          }
+        },
+        {
           "version": "0.95.2",
           "publishTimestamp": 1797263833,
           "source": {
@@ -107517,12 +107527,19 @@
           "oauth",
           "web-search",
           "image-generation"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 7394
-        }
+        ]
       },
       "versions": [
+        {
+          "version": "3.3.2",
+          "publishTimestamp": 1797270741,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "0.1.7-rc.2 || 0.2.0-rc.1 || 0.2.0-rc.2 || 0.2.1-alpha.1 || 0.2.1-alpha.2 || 0.2.1-alpha.3 || 0.2.1-alpha.4 || 0.2.1-alpha.5 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-alpha.2 || 0.2.2-alpha.3 || >=0.2.2-rc.1 <0.2.3-0 || >=0.2.3-alpha.2 <0.2.4-0 || >=0.3.0-alpha.1 <0.3.1-0 || >=0.2.1-alpha.1 <0.2.2-0 || >=0.2.2-alpha.2 <0.2.3-0"
+          }
+        },
         {
           "version": "3.3.1",
           "publishTimestamp": 1797234309,
@@ -109438,12 +109455,7 @@
             "type": "npm"
           }
         }
-      ],
-      "metadata": {
-        "sortKeys": {
-          "npm_weekly_downloads": 2460
-        }
-      }
+      ]
     },
     {
       "name": "@uumit-ai/dsh-uumit-remote",
@@ -109463,10 +109475,7 @@
           "uumit",
           "tunnel",
           "frp"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 254
-        }
+        ]
       },
       "versions": [
         {
@@ -109530,10 +109539,7 @@
           "tianacloud",
           "web-app",
           "templates"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 512
-        }
+        ]
       },
       "versions": [
         {
@@ -109634,10 +109640,7 @@
           "provider",
           "plugin",
           "bundle"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 3450
-        }
+        ]
       },
       "versions": [
         {
@@ -110846,10 +110849,7 @@
           "ios-simulator",
           "plugin",
           "ios"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 452
-        }
+        ]
       },
       "versions": [
         {
@@ -110981,10 +110981,7 @@
           "handoff",
           "issue-tracker",
           "deck"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 1332
-        }
+        ]
       },
       "versions": [
         {
@@ -111802,10 +111799,7 @@
           "channel",
           "plugin",
           "remote-control"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 1226
-        }
+        ]
       },
       "versions": [
         {
@@ -112143,10 +112137,7 @@
           "workspace",
           "nodejs",
           "esm"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 27768
-        }
+        ]
       },
       "versions": [
         {
@@ -113273,12 +113264,7 @@
             "dsh": "^0.1.0-rc.5"
           }
         }
-      ],
-      "metadata": {
-        "sortKeys": {
-          "npm_weekly_downloads": 132
-        }
-      }
+      ]
     },
     {
       "name": "dsh-config-manager",
@@ -116744,10 +116730,7 @@
           "ai-models",
           "typescript",
           "nodejs"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 800
-        }
+        ]
       },
       "versions": [
         {
@@ -117046,10 +117029,7 @@
           "plugin",
           "prompt",
           "prompt-engineering"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 4547
-        }
+        ]
       },
       "versions": [
         {
@@ -123957,10 +123937,7 @@
           "terminal",
           "tui",
           "cli"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 460
-        }
+        ]
       },
       "versions": [
         {
@@ -128333,10 +128310,7 @@
           "移动端",
           "dsh移动端",
           "手机远程"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 1572
-        }
+        ]
       },
       "versions": [
         {
@@ -129379,10 +129353,7 @@
           "docx",
           "xlsx",
           "pptx"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 344
-        }
+        ]
       },
       "versions": [
         {
@@ -130254,10 +130225,7 @@
           "bilibili",
           "bullet-comment",
           "meme"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 983
-        }
+        ]
       },
       "versions": [
         {
@@ -132240,10 +132208,7 @@
           "dsh-plugin",
           "sidebar-browser",
           "startpage"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 5310
-        }
+        ]
       },
       "versions": [
         {
@@ -132353,10 +132318,7 @@
           "pi-package",
           "migration",
           "compatibility"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 538
-        }
+        ]
       },
       "versions": [
         {
@@ -134355,10 +134317,7 @@
           "memory",
           "plugin",
           "auto-memory"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 1829
-        }
+        ]
       },
       "versions": [
         {
@@ -135215,10 +135174,7 @@
           "sub2api",
           "dsh-bundle",
           "cordis-plugin"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 267
-        }
+        ]
       },
       "versions": [
         {
@@ -135246,10 +135202,7 @@
           "comfyui",
           "image-generation",
           "video-generation"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 1392
-        }
+        ]
       },
       "versions": [
         {
@@ -135624,10 +135577,7 @@
           "agent-review",
           "plan-mode",
           "acceptance-review"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 173
-        }
+        ]
       },
       "versions": [
         {
@@ -136540,10 +136490,7 @@
           "ai",
           "llm",
           "toolbox"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 1537
-        }
+        ]
       },
       "versions": [
         {
@@ -138061,10 +138008,7 @@
           "ai-agent",
           "session",
           "productivity"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 2183
-        }
+        ]
       },
       "versions": [
         {
@@ -138756,12 +138700,7 @@
             "type": "npm"
           }
         }
-      ],
-      "metadata": {
-        "sortKeys": {
-          "npm_weekly_downloads": 1062
-        }
-      }
+      ]
     },
     {
       "name": "@changfenhuang/dsh-annotation",
@@ -139360,12 +139299,7 @@
             "type": "npm"
           }
         }
-      ],
-      "metadata": {
-        "sortKeys": {
-          "npm_weekly_downloads": 1444
-        }
-      }
+      ]
     },
     {
       "name": "dsh-session-manager",
@@ -140337,10 +140271,7 @@
           "workspace",
           "change-ledger",
           "turn-rewind"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 1286
-        }
+        ]
       },
       "versions": [
         {
@@ -140714,12 +140645,7 @@
             "dsh": "^0.1.0-rc.7"
           }
         }
-      ],
-      "metadata": {
-        "sortKeys": {
-          "npm_weekly_downloads": 777
-        }
-      }
+      ]
     },
     {
       "name": "@yejiming/dsh-data-agent",
@@ -140919,12 +140845,7 @@
             "dsh": "^0.1.0-rc.6"
           }
         }
-      ],
-      "metadata": {
-        "sortKeys": {
-          "npm_weekly_downloads": 448
-        }
-      }
+      ]
     },
     {
       "name": "dsh-mcp-connector",
@@ -143708,10 +143629,7 @@
           "grok",
           "grok-search-rs",
           "mcp"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 516
-        }
+        ]
       },
       "versions": [
         {
@@ -144787,10 +144705,7 @@
           "sqlite",
           "cordis",
           "llm"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 1440
-        }
+        ]
       },
       "versions": [
         {
@@ -145264,10 +145179,7 @@
           "visualization",
           "publication-figures",
           "reproducible-research"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 225
-        }
+        ]
       },
       "versions": [
         {
@@ -145591,12 +145503,7 @@
             "type": "npm"
           }
         }
-      ],
-      "metadata": {
-        "sortKeys": {
-          "npm_weekly_downloads": 1979
-        }
-      }
+      ]
     },
     {
       "name": "dsh-claude-preset",
@@ -145620,10 +145527,7 @@
           "deepseek-harness",
           "claude-code",
           "preset"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 13006
-        }
+        ]
       },
       "versions": [
         {
@@ -146154,10 +146058,7 @@
           "github-copilot",
           "coding-agent",
           "handoff"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 156
-        }
+        ]
       },
       "versions": [
         {
@@ -146964,10 +146865,7 @@
           "workspace",
           "plugin",
           "windows"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 718
-        }
+        ]
       },
       "versions": [
         {
@@ -147058,10 +146956,7 @@
           "cordis",
           "recall",
           "撤回"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 356
-        }
+        ]
       },
       "versions": [
         {
@@ -147106,10 +147001,7 @@
           "embedding",
           "vector-search",
           "cherry-studio"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 1378
-        }
+        ]
       },
       "versions": [
         {
@@ -147311,10 +147203,7 @@
           "unattended-run",
           "interactive-cards",
           "session-panel"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 5971
-        }
+        ]
       },
       "versions": [
         {
@@ -148200,10 +148089,7 @@
           "source-traceability",
           "source-tracing",
           "evidence-gate"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 4511
-        }
+        ]
       },
       "versions": [
         {
@@ -150801,10 +150687,7 @@
           "tui",
           "dark",
           "multi-theme"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 1017
-        }
+        ]
       },
       "versions": [
         {
@@ -151296,10 +151179,7 @@
           "approval",
           "审批",
           "自动审批"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 702
-        }
+        ]
       },
       "versions": [
         {
@@ -151351,10 +151231,7 @@
           "codex",
           "openai",
           "provider"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 9643
-        }
+        ]
       },
       "versions": [
         {
@@ -154062,10 +153939,7 @@
           "session-status",
           "pet",
           "desktop-companion"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 415
-        }
+        ]
       },
       "versions": [
         {
@@ -154158,10 +154032,7 @@
           "multimodal",
           "asr",
           "ffmpeg"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 254
-        }
+        ]
       },
       "versions": [
         {
@@ -154491,12 +154362,7 @@
             "dsh": "^0.1.0-rc.6"
           }
         }
-      ],
-      "metadata": {
-        "sortKeys": {
-          "npm_weekly_downloads": 638
-        }
-      }
+      ]
     },
     {
       "name": "dsh-run2skill",
@@ -157799,10 +157665,7 @@
           "remote",
           "monitor",
           "observability"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 649
-        }
+        ]
       },
       "versions": [
         {
@@ -159735,10 +159598,7 @@
           "plugin",
           "research",
           "literature"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 1528
-        }
+        ]
       },
       "versions": [
         {
@@ -160767,10 +160627,7 @@
           "password",
           "extension",
           "plugin"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 509
-        }
+        ]
       },
       "versions": [
         {
@@ -178138,10 +177995,7 @@
           "prompt-engineering",
           "ai-agents",
           "developer-tools"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 1993
-        }
+        ]
       },
       "versions": [
         {
@@ -182995,10 +182849,7 @@
           "windows",
           "shell",
           "dsh-plugin"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 1735
-        }
+        ]
       },
       "versions": [
         {
@@ -186676,6 +186527,16 @@
         ]
       },
       "versions": [
+        {
+          "version": "2.0.127",
+          "publishTimestamp": 1797271153,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0 || >=0.3.0-0 <0.4.0-0"
+          }
+        },
         {
           "version": "2.0.126",
           "publishTimestamp": 1797191414,
@@ -192023,10 +191884,7 @@
           "token",
           "context",
           "usage"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 447
-        }
+        ]
       },
       "versions": [
         {
@@ -205930,10 +205788,7 @@
           "calendar",
           "ai-agent",
           "plugin"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 531
-        }
+        ]
       },
       "versions": [
         {
@@ -206492,10 +206347,7 @@
           "cookie",
           "startup",
           "guard"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 584
-        }
+        ]
       },
       "versions": [
         {
@@ -207595,10 +207447,7 @@
           "session-manager",
           "archived-sessions",
           "session"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 2664
-        }
+        ]
       },
       "versions": [
         {
@@ -208370,10 +208219,7 @@
           "remote-access",
           "gateway",
           "login"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 482
-        }
+        ]
       },
       "versions": [
         {
@@ -209314,10 +209160,7 @@
           "galgame",
           "visual-novel",
           "desktop-pet"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 629
-        }
+        ]
       },
       "versions": [
         {
@@ -212308,10 +212151,7 @@
           "multimodal",
           "qwen-vl",
           "openai-compatible"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 279
-        }
+        ]
       },
       "versions": [
         {
@@ -216294,10 +216134,7 @@
           "cumcm",
           "mcm",
           "ultramath"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 277
-        }
+        ]
       },
       "versions": [
         {
@@ -218504,10 +218341,7 @@
           "opencode-bridge",
           "free-models",
           "llm-adapter"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 1024
-        }
+        ]
       },
       "versions": [
         {
@@ -223357,12 +223191,7 @@
             "dsh": "^0.1.0-rc.6"
           }
         }
-      ],
-      "metadata": {
-        "sortKeys": {
-          "npm_weekly_downloads": 57653
-        }
-      }
+      ]
     },
     {
       "name": "sage-mem",
@@ -226601,10 +226430,7 @@
           "asr",
           "whisper",
           "voice-input"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 938
-        }
+        ]
       },
       "versions": [
         {
@@ -228373,10 +228199,7 @@
           "pdf",
           "pptx",
           "cordis"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 356
-        }
+        ]
       },
       "versions": [
         {
@@ -230156,10 +229979,7 @@
           "playwright",
           "responses-api",
           "free-ai"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 606
-        }
+        ]
       },
       "versions": [
         {
@@ -232841,10 +232661,7 @@
           "dsh-plugin",
           "mcp",
           "model-context-protocol"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 761
-        }
+        ]
       },
       "versions": [
         {
@@ -233095,10 +232912,7 @@
           "skills",
           "agent",
           "methodology"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 661
-        }
+        ]
       },
       "versions": [
         {
@@ -235501,10 +235315,7 @@
           "agent-client-protocol",
           "acp",
           "ai-agents"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 2562
-        }
+        ]
       },
       "versions": [
         {
@@ -236778,7 +236589,10 @@
           "sqlite",
           "remote-knowledge",
           "web-ui"
-        ]
+        ],
+        "sortKeys": {
+          "npm_weekly_downloads": 1352
+        }
       },
       "versions": [
         {
@@ -237611,10 +237425,7 @@
           "gate",
           "steer",
           "tool-round"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 613
-        }
+        ]
       },
       "versions": [
         {
@@ -238279,10 +238090,7 @@
           "dsh-plugin",
           "theme",
           "zhuoer"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 2210
-        }
+        ]
       },
       "versions": [
         {
@@ -239497,10 +239305,7 @@
           "capabilities",
           "supply-chain",
           "plugin"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 196
-        }
+        ]
       },
       "versions": [
         {
@@ -240022,10 +239827,7 @@
           "cli",
           "dsh",
           "dsh-plugin"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 497
-        }
+        ]
       },
       "versions": [
         {
@@ -240542,12 +240344,7 @@
             "dsh": "^0.1.0-rc.6"
           }
         }
-      ],
-      "metadata": {
-        "sortKeys": {
-          "npm_weekly_downloads": 216
-        }
-      }
+      ]
     },
     {
       "name": "dsh-model-context-catalog",
@@ -243481,10 +243278,7 @@
           "llm",
           "cordis",
           "plugin"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 659
-        }
+        ]
       },
       "versions": [
         {
@@ -244265,10 +244059,7 @@
           "sandbox",
           "terminal",
           "sidebar"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 936
-        }
+        ]
       },
       "versions": [
         {
@@ -245624,10 +245415,7 @@
           "llm",
           "image-generation",
           "image-editing"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 3748
-        }
+        ]
       },
       "versions": [
         {
@@ -247039,10 +246827,7 @@
           "cordis",
           "authentication",
           "reverse-proxy"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 461
-        }
+        ]
       },
       "versions": [
         {
@@ -247664,10 +247449,7 @@
           "better-input",
           "voice",
           "speech-to-text"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 490
-        }
+        ]
       },
       "versions": [
         {
@@ -248641,10 +248423,7 @@
           "web-search",
           "tinyfish",
           "search"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 988
-        }
+        ]
       },
       "versions": [
         {
@@ -249274,10 +249053,7 @@
           "effective-asking",
           "prompt",
           "agent"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 2334
-        }
+        ]
       },
       "versions": [
         {
@@ -249420,10 +249196,7 @@
           "long-term-memory",
           "agent",
           "retrieval"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 178
-        }
+        ]
       },
       "versions": [
         {
@@ -249517,10 +249290,7 @@
           "ranking",
           "leaderboard",
           "recommendation"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 259
-        }
+        ]
       },
       "versions": [
         {
@@ -249742,10 +249512,7 @@
           "skill",
           "plugin",
           "cordis"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 440
-        }
+        ]
       },
       "versions": [
         {
@@ -251037,12 +250804,7 @@
             "dsh": "^0.1.0-rc.6"
           }
         }
-      ],
-      "metadata": {
-        "sortKeys": {
-          "npm_weekly_downloads": 108
-        }
-      }
+      ]
     },
     {
       "name": "dsh-mo-image",
@@ -251060,10 +250822,7 @@
           "deepseek-harness",
           "image",
           "openai-images"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 1582
-        }
+        ]
       },
       "versions": [
         {
@@ -252029,12 +251788,7 @@
             "dsh": "^0.1.0-rc.6"
           }
         }
-      ],
-      "metadata": {
-        "sortKeys": {
-          "npm_weekly_downloads": 227
-        }
-      }
+      ]
     },
     {
       "name": "dsh-bundle-antigravity-acp",
@@ -252061,10 +251815,7 @@
           "agent-client-protocol",
           "gemini",
           "model-provider"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 5035
-        }
+        ]
       },
       "versions": [
         {
@@ -253119,10 +252870,7 @@
           "react",
           "mermaid",
           "katex"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 169
-        }
+        ]
       },
       "versions": [
         {
@@ -253183,10 +252931,7 @@
           "spec-driven",
           "dag",
           "agentic-workflow"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 878
-        }
+        ]
       },
       "versions": [
         {
@@ -253857,10 +253602,7 @@
           "workflow",
           "ai-agent",
           "human-in-the-loop"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 649
-        }
+        ]
       },
       "versions": [
         {
@@ -317400,7 +317142,10 @@
           "llm-provider",
           "usage-dashboard",
           "quota-limits"
-        ]
+        ],
+        "sortKeys": {
+          "npm_weekly_downloads": 980
+        }
       },
       "versions": [
         {
@@ -326177,7 +325922,10 @@
           "compaction",
           "rollover",
           "llm"
-        ]
+        ],
+        "sortKeys": {
+          "npm_weekly_downloads": 431
+        }
       },
       "versions": [
         {
@@ -331727,7 +331475,10 @@
           "zed",
           "coding-agent",
           "cordis-plugin"
-        ]
+        ],
+        "sortKeys": {
+          "npm_weekly_downloads": 295
+        }
       },
       "versions": [
         {
@@ -415560,7 +415311,10 @@
           "computer-use",
           "dsh-plugin",
           "cordis"
-        ]
+        ],
+        "sortKeys": {
+          "npm_weekly_downloads": 253
+        }
       },
       "versions": [
         {
@@ -423649,7 +423403,10 @@
           "pixel-office",
           "roles",
           "agency-agents"
-        ]
+        ],
+        "sortKeys": {
+          "npm_weekly_downloads": 259
+        }
       },
       "versions": [
         {
@@ -450333,7 +450090,10 @@
           "conversation",
           "mesh",
           "dsh-plugin"
-        ]
+        ],
+        "sortKeys": {
+          "npm_weekly_downloads": 314
+        }
       },
       "versions": [
         {
@@ -455142,7 +454902,10 @@
           "workspace",
           "drawer",
           "file-preview"
-        ]
+        ],
+        "sortKeys": {
+          "npm_weekly_downloads": 98
+        }
       },
       "versions": [
         {
@@ -455900,7 +455663,10 @@
           "commit-graph",
           "stash",
           "diff"
-        ]
+        ],
+        "sortKeys": {
+          "npm_weekly_downloads": 331
+        }
       },
       "versions": [
         {
@@ -474593,7 +474359,10 @@
           "theme",
           "skin",
           "neko"
-        ]
+        ],
+        "sortKeys": {
+          "npm_weekly_downloads": 37
+        }
       },
       "versions": [
         {
@@ -476748,7 +476517,10 @@
           "dsh-plugin",
           "timeline",
           "user-message"
-        ]
+        ],
+        "sortKeys": {
+          "npm_weekly_downloads": 368
+        }
       },
       "versions": [
         {
@@ -491448,7 +491220,10 @@
           "database",
           "jdbc",
           "redis"
-        ]
+        ],
+        "sortKeys": {
+          "npm_weekly_downloads": 450
+        }
       },
       "versions": [
         {
@@ -520302,7 +520077,10 @@
           "web",
           "ui",
           "action-row"
-        ]
+        ],
+        "sortKeys": {
+          "npm_weekly_downloads": 145
+        }
       },
       "versions": [
         {
@@ -524809,7 +524587,12 @@
             "type": "npm"
           }
         }
-      ]
+      ],
+      "metadata": {
+        "sortKeys": {
+          "npm_weekly_downloads": 213
+        }
+      }
     },
     {
       "name": "gitee-ai-employee",
@@ -528047,6 +527830,13 @@
         "url": "https://github.com/rayadesune/DeepSeek-Harness-chat-billing"
       },
       "versions": [
+        {
+          "version": "2.1.0",
+          "publishTimestamp": 1797271097,
+          "source": {
+            "type": "npm"
+          }
+        },
         {
           "version": "2.0.0",
           "publishTimestamp": 1796194843,
@@ -545323,7 +545113,10 @@
           "reasoning-effort",
           "vision-routing",
           "llm"
-        ]
+        ],
+        "sortKeys": {
+          "npm_weekly_downloads": 75
+        }
       },
       "versions": [
         {
@@ -581194,6 +580987,16 @@
       },
       "versions": [
         {
+          "version": "0.3.1",
+          "publishTimestamp": 1797270743,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 <0.2.1-rc.0 || >=0.2.1-rc.1 <0.2.2-rc.0 || >=0.2.2-rc.0 <0.3.0-0 || >=0.3.0-0"
+          }
+        },
+        {
           "version": "0.3.0",
           "publishTimestamp": 1797224735,
           "source": {
@@ -589208,7 +589011,10 @@
           "thinking",
           "chain-of-thought",
           "assistant-step"
-        ]
+        ],
+        "sortKeys": {
+          "npm_weekly_downloads": 190
+        }
       },
       "versions": [
         {
@@ -591055,7 +590861,10 @@
           "ast",
           "code-search",
           "outline"
-        ]
+        ],
+        "sortKeys": {
+          "npm_weekly_downloads": 292
+        }
       },
       "versions": [
         {
@@ -593677,7 +593486,10 @@
           "privacy",
           "security",
           "vault"
-        ]
+        ],
+        "sortKeys": {
+          "npm_weekly_downloads": 62
+        }
       },
       "versions": [
         {
@@ -602406,10 +602218,7 @@
           "fabric",
           "neoforge",
           "forge"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 301
-        }
+        ]
       },
       "versions": [
         {
@@ -607317,7 +607126,10 @@
           "qwen",
           "gemini",
           "ollama"
-        ]
+        ],
+        "sortKeys": {
+          "npm_weekly_downloads": 277
+        }
       },
       "versions": [
         {
@@ -617534,7 +617346,10 @@
           "artplayer",
           "electron",
           "sidebar"
-        ]
+        ],
+        "sortKeys": {
+          "npm_weekly_downloads": 238
+        }
       },
       "versions": [
         {
@@ -619226,7 +619041,10 @@
           "calibguard",
           "security",
           "malware-detection"
-        ]
+        ],
+        "sortKeys": {
+          "npm_weekly_downloads": 414
+        }
       },
       "versions": [
         {
@@ -634156,7 +633974,10 @@
           "model-comparison",
           "evaluation",
           "git-worktree"
-        ]
+        ],
+        "sortKeys": {
+          "npm_weekly_downloads": 22
+        }
       },
       "versions": [
         {
@@ -634752,7 +634573,10 @@
           "models",
           "favorites",
           "ui"
-        ]
+        ],
+        "sortKeys": {
+          "npm_weekly_downloads": 98
+        }
       },
       "versions": [
         {
@@ -635069,7 +634893,10 @@
           "cordis",
           "bot",
           "streaming-card"
-        ]
+        ],
+        "sortKeys": {
+          "npm_weekly_downloads": 313
+        }
       },
       "versions": [
         {
@@ -659120,7 +658947,10 @@
           "电机设计",
           "永磁同步电机",
           "异步电机"
-        ]
+        ],
+        "sortKeys": {
+          "npm_weekly_downloads": 526
+        }
       },
       "versions": [
         {
@@ -691872,7 +691702,10 @@
           "skill",
           "skill-manage",
           "cordis"
-        ]
+        ],
+        "sortKeys": {
+          "npm_weekly_downloads": 47
+        }
       },
       "versions": [
         {
@@ -709109,7 +708942,10 @@
           "web",
           "upload",
           "file-attachment"
-        ]
+        ],
+        "sortKeys": {
+          "npm_weekly_downloads": 38
+        }
       },
       "versions": [
         {
@@ -709306,7 +709142,10 @@
           "inspector",
           "ai-coding-agent",
           "web-client-plugin"
-        ]
+        ],
+        "sortKeys": {
+          "npm_weekly_downloads": 498
+        }
       },
       "versions": [
         {
@@ -719213,7 +719052,10 @@
           "language-set",
           "system-prompt",
           "ai-language"
-        ]
+        ],
+        "sortKeys": {
+          "npm_weekly_downloads": 38
+        }
       },
       "versions": [
         {
@@ -734267,7 +734109,10 @@
           "update",
           "updater",
           "plugin"
-        ]
+        ],
+        "sortKeys": {
+          "npm_weekly_downloads": 75
+        }
       },
       "versions": [
         {
@@ -738351,7 +738196,10 @@
           "tone",
           "writing-style",
           "chinese"
-        ]
+        ],
+        "sortKeys": {
+          "npm_weekly_downloads": 151
+        }
       },
       "versions": [
         {
@@ -741951,7 +741799,10 @@
           "chat",
           "webview",
           "embed"
-        ]
+        ],
+        "sortKeys": {
+          "npm_weekly_downloads": 398
+        }
       },
       "versions": [
         {
@@ -748138,7 +747989,10 @@
           "deepseek-harness",
           "plugin",
           "balance"
-        ]
+        ],
+        "sortKeys": {
+          "npm_weekly_downloads": 161
+        }
       },
       "versions": [
         {
@@ -757120,7 +756974,12 @@
             "type": "npm"
           }
         }
-      ]
+      ],
+      "metadata": {
+        "sortKeys": {
+          "npm_weekly_downloads": 42
+        }
+      }
     },
     {
       "name": "dsh-deploy-master",
@@ -761283,7 +761142,10 @@
           "dros",
           "deepseek-harness",
           "circuit-breaker"
-        ]
+        ],
+        "sortKeys": {
+          "npm_weekly_downloads": 275
+        }
       },
       "versions": [
         {
@@ -770853,7 +770715,12 @@
             "dsh": ">=0.2.0-rc.1 <3"
           }
         }
-      ]
+      ],
+      "metadata": {
+        "sortKeys": {
+          "npm_weekly_downloads": 400
+        }
+      }
     },
     {
       "name": "dsh-fulltext",
@@ -799240,7 +799107,10 @@
           "theme",
           "monokai-pro",
           "monokai"
-        ]
+        ],
+        "sortKeys": {
+          "npm_weekly_downloads": 82
+        }
       },
       "versions": [
         {
@@ -817272,7 +817142,10 @@
           "tap",
           "cordis-plugin",
           "web-ui"
-        ]
+        ],
+        "sortKeys": {
+          "npm_weekly_downloads": 32
+        }
       },
       "versions": [
         {
@@ -847120,7 +846993,10 @@
           "plugin",
           "sidebar",
           "git"
-        ]
+        ],
+        "sortKeys": {
+          "npm_weekly_downloads": 257
+        }
       },
       "versions": [
         {
@@ -848895,7 +848771,10 @@
           "dsh-plugin",
           "skills",
           "web-ui"
-        ]
+        ],
+        "sortKeys": {
+          "npm_weekly_downloads": 151
+        }
       },
       "versions": [
         {
@@ -851375,10 +851254,7 @@
           "symmetry",
           "threejs",
           "3d-atlas"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 146
-        }
+        ]
       },
       "versions": [
         {
@@ -851569,12 +851445,7 @@
             "type": "npm"
           }
         }
-      ],
-      "metadata": {
-        "sortKeys": {
-          "npm_weekly_downloads": 257
-        }
-      }
+      ]
     },
     {
       "name": "@nangeagi/dsh-sop-capsules",
@@ -851621,12 +851492,7 @@
             "dsh": ">=0.1.2-rc.1 <0.2.0-0 >=0.1.5-rc.2"
           }
         }
-      ],
-      "metadata": {
-        "sortKeys": {
-          "npm_weekly_downloads": 25
-        }
-      }
+      ]
     },
     {
       "name": "dsh-soul-radar",
@@ -851666,10 +851532,7 @@
           "context-linking",
           "prose",
           "review"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 1334
-        }
+        ]
       },
       "versions": [
         {
@@ -852000,10 +851863,7 @@
           "locale",
           "russian",
           "ru"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 100
-        }
+        ]
       },
       "versions": [
         {
@@ -852043,10 +851903,7 @@
           "markdown",
           "imap",
           "mcp"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 366
-        }
+        ]
       },
       "versions": [
         {
@@ -852117,10 +851974,7 @@
           "provenance",
           "audit",
           "claims"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 118
-        }
+        ]
       },
       "versions": [
         {
@@ -852163,10 +852017,7 @@
           "vllm",
           "sglang",
           "monitoring"
-        ],
-        "sortKeys": {
-          "npm_weekly_downloads": 233
-        }
+        ]
       },
       "versions": [
         {
@@ -855505,7 +855356,10 @@
           "bigmodel",
           "zhipu",
           "z.ai"
-        ]
+        ],
+        "sortKeys": {
+          "npm_weekly_downloads": 856
+        }
       },
       "versions": [
         {
@@ -866793,7 +866647,10 @@
           "html",
           "share",
           "conversation"
-        ]
+        ],
+        "sortKeys": {
+          "npm_weekly_downloads": 86
+        }
       },
       "versions": [
         {
@@ -869882,7 +869739,12 @@
             "type": "npm"
           }
         }
-      ]
+      ],
+      "metadata": {
+        "sortKeys": {
+          "npm_weekly_downloads": 313
+        }
+      }
     },
     {
       "name": "dsh-unbrand",
@@ -880629,7 +880491,10 @@
           "instructions",
           "agents",
           "workspace"
-        ]
+        ],
+        "sortKeys": {
+          "npm_weekly_downloads": 583
+        }
       },
       "versions": [
         {
@@ -881667,7 +881532,10 @@
           "grok",
           "oauth",
           "supergrok"
-        ]
+        ],
+        "sortKeys": {
+          "npm_weekly_downloads": 1061
+        }
       },
       "versions": [
         {
@@ -885474,7 +885342,10 @@
           "deepseek-harness",
           "dsh-plugin",
           "dsh-bundle"
-        ]
+        ],
+        "sortKeys": {
+          "npm_weekly_downloads": 43
+        }
       },
       "versions": [
         {
@@ -890520,7 +890391,10 @@
           "dictionary",
           "word-selection",
           "划词翻译"
-        ]
+        ],
+        "sortKeys": {
+          "npm_weekly_downloads": 297
+        }
       },
       "versions": [
         {
